@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: 'Times New Roman', serif;
+  background-color: #eef3ea;
+}
+
+.header {
+  background-color: #9fb55c;
+  padding: 10px 40px;
+  color: #2c2c2c;
+  font-family: 'Georgia', serif;
+}
+
+.top-banner {
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.top-banner strong {
+  color: #b81d1d;
+}
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 0;
+}
+
+.nav-bar button {
+  font-size: 18px;
+  padding: 10px 20px;
+  border: 2px solid #7ca242;
+  border-radius: 8px;
+  background-color: white;
+  cursor: pointer;
+  font-family: 'Georgia', serif;
+}
+
+.nav-bar input {
+  margin-left: auto;
+  font-size: 16px;
+  padding: 5px 10px;
+  border: none;
+  border-bottom: 2px solid black;
+  outline: none;
+}
+
+.main-content {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.content-box {
+  display: flex;
+  background-color: white;
+  border: 2px solid #c5c5c5;
+  padding: 20px;
+  width: 900px;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+.left-section {
+  flex: 1;
+  padding-right: 20px;
+  border-right: 1px solid #ddd;
+}
+
+.right-section {
+  flex: 1;
+  padding-left: 20px;
+}
+
+.recipe-card {
+  margin-bottom: 30px;
+}
+
+.recipe-card img {
+  width: 180px;
+  border-radius: 10px;
+}
+
+.recipe-card h3 {
+  font-size: 22px;
+  margin-top: 10px;
+  font-family: 'Georgia', serif;
+}
